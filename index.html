@@ -1,0 +1,158 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>逸刻时光 | 个人主页</title>
+    <link rel="stylesheet" href="./style.css">
+    <meta name="description" content="分享我的摄影作品、文章随笔与个人简历">
+</head>
+<body>
+    <!-- 导航栏 -->
+    <header class="site-header">
+        <div class="container">
+            <a href="#" class="logo">逸刻时光</a>
+            <nav class="main-nav">
+                <ul class="nav-list">
+                    <li><a href="#home" class="active">首页</a></li>
+                    <li><a href="#articles">文章</a></li>
+
+                    <li><a href="#resume">简历</a></li>
+                </ul>
+                <button class="menu-toggle" aria-label="切换菜单">
+                    <span></span>
+                    <span></span>
+                    <span></span>
+                </button>
+            </nav>
+        </div>
+    </header>
+
+    <!-- 移动端菜单 -->
+    <div class="mobile-menu">
+        <a href="#home">首页</a>
+        <a href="#articles">文章</a>
+
+        <a href="#resume">简历</a>
+    </div>
+
+    <main>
+        <!-- 首页/Hero 区域 -->
+        <section id="home" class="hero-section">
+            <div class="container">
+                <div class="hero-content">
+                    <h1>拥抱<br><span class="highlight">新时代</span></h1>
+                    <p class="subtitle">AI训练师</p>
+                    <p class="intro-text">
+                        每一行prompt，都在引导着模型走向更智能
+                    </p>
+                    <div class="social-links">
+                        <a href="#" target="_blank" aria-label="小红书" class="social-icon">
+                            <!-- 小红书 Icon SVG -->
+                            <svg viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+                                <path d="M12 2C6.48 2 2 6.48 2 12C2 17.52 6.48 22 12 22C17.52 22 22 17.52 22 12C22 6.48 17.52 2 12 2ZM8.5 16.5C8.5 16.5 8.5 13 10 12C9 11.5 8 11 8 9.5C8 8 9 7 10.5 7C12 7 12.5 8 12.5 8.5C12.5 8 13 7 14.5 7C16 7 17 8 17 9.5C17 11 16 11.5 15 12C16.5 13 16.5 16.5 16.5 16.5H14C14 16.5 14 14.5 12.5 13.5C11 14.5 11 16.5 11 16.5H8.5Z" fill="currentColor"/>
+                            </svg>
+                            <span>小红书</span>
+                        </a>
+                        <a href="mailto:contact@example.com" class="social-icon">
+                            <!-- Mail Icon SVG -->
+                            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                                <path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"></path>
+                                <polyline points="22,6 12,13 2,6"></polyline>
+                            </svg>
+                            <span>联系我</span>
+                        </a>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- 文章列表 -->
+        <section id="articles" class="section-block">
+            <div class="container">
+                <h2 class="section-title">最新随笔</h2>
+                <div class="article-grid">
+                    <article class="article-card">
+                        <div class="article-meta">2018</div>
+                        <h3 class="article-title"><a href="#">2018年GPT-1</a></h3>
+                        <p class="article-excerpt">
+                            GPT系列的开端，奠定了基于Transformer的预训练模型基础
+                        </p>
+                        <a href="#" class="read-more">阅读全文 &rarr;</a>
+                    </article>
+                    <article class="article-card">
+                        <div class="article-meta">2024.1</div>
+                        <h3 class="article-title"><a href="#">DeepSeek V2 开源</a></h3>
+                        <p class="article-excerpt">
+                            将技术细节、模型权重和论文全面公开，引发业界震动。
+                        </p>
+                        <a href="#" class="read-more">阅读全文 &rarr;</a>
+                    </article>
+                    <article class="article-card">
+                        <div class="article-meta">至今</div>
+                        <h3 class="article-title"><a href="#">百花齐放</a></h3>
+                        <p class="article-excerpt">
+                            GPT-5.2、Gemini、DeepSeek、通义千问、Kimi融入生活
+                        </p>
+                        <a href="#" class="read-more">阅读全文 &rarr;</a>
+                    </article>
+                </div>
+            </div>
+        </section>
+
+
+
+        <!-- 简历/关于 -->
+        <section id="resume" class="section-block">
+            <div class="container">
+                <div class="resume-container">
+                    <h2 class="section-title">关于我 & 简历</h2>
+                    <div class="resume-content">
+                        <div class="resume-section">
+                            <h3>个人简介</h3>
+                            <p>你好，我是刘俊。一名AI训练的爱好者。我喜欢用机器语言，让大模型帮我干活。</p>
+                        </div>
+                        <div class="resume-section">
+                            <h3>技能专长</h3>
+                            <ul class="skill-list">
+                                <li>HTML5 / CSS3 / JavaScript</li>
+                                <li>React / Vue.js</li>
+                                <li>UI/UX Design</li>
+                                <li>Photography / Lightroom</li>
+                            </ul>
+                        </div>
+                        <div class="resume-section">
+                            <h3>经历</h3>
+                            <ul class="timeline">
+                                <li>
+                                    <span class="date">2023 - 至今</span>
+                                    <strong>大学生</strong>
+                                    <p>在校主修计算机专业，专注于大模型应用与前端技术。</p>
+                                </li>
+                                <li>
+                                    <span class="date">2024 - 至今</span>
+                                    <strong>自由摄影师</strong>
+                                    <p>独立承接商业拍摄与个人写真项目。</p>
+                                </li>
+                            </ul>
+                        </div>
+                        <a href="#" class="btn btn-primary">下载完整简历 (PDF)</a>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer class="site-footer">
+        <div class="container">
+            <p>&copy; 2024 逸刻时光. All Rights Reserved.</p>
+            <div class="footer-links">
+                <a href="#">隐私政策</a>
+                <a href="#">联系方式</a>
+            </div>
+        </div>
+    </footer>
+
+    <script src="./script.js"></script>
+</body>
+</html>
